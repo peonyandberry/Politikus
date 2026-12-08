@@ -3,6 +3,15 @@
    Loads JSON datasets with fetch, with graceful error handling.
    ============================================================ */
 
+// Base path for static hosting (GitHub Pages serves projects under /<repo>/).
+// Derived from where index.html was loaded from; falls back to '/' locally.
+const BASE_PATH = (() => {
+  const path = window.location.pathname.replace(/index\.html$/, '');
+  // On localhost root, pathname is '/'. On Pages, '/Politikus/'. Serve relative
+  // to the directory containing index.html so all data/asset paths resolve.
+  return path.endsWith('/') ? path : path + '/';
+})();
+
 const DataLoader = {
   cache: {},
   // Failed loads are remembered briefly so rapid route changes don't hammer
@@ -16,7 +25,7 @@ const DataLoader = {
       throw failed.error;
     }
     try {
-      const json = await this._fetchWithRetry(`data/${name}.json`, 3);
+      const json = await this._fetchWithRetry(`${BASE_PATH}data/${name}.json`, 3);
       this.cache[name] = json;
       if (this._failures) delete this._failures[name];
       return json;
@@ -184,7 +193,7 @@ function refreshIcons() {
 function partyLogoPlate(party, sizeClass) {
   const cls = 'party-logo' + (sizeClass ? ' ' + sizeClass : '');
   if (party.logo_file) {
-    return `<span class="${cls}"><img src="${party.logo_file}" alt="${Language.current === 'ms' ? 'Logo' : 'Logo of'} ${party.abbreviation || tr(party.name)}" loading="lazy"
+    return `<span class="${cls}"><img src="${BASE_PATH}${party.logo_file}" alt="${Language.current === 'ms' ? 'Logo' : 'Logo of'} ${party.abbreviation || tr(party.name)}" loading="lazy"
       onerror="this.parentNode.classList.add('unavailable'); this.outerHTML='<span class=\\'initials\\'>${party.abbreviation || '?'}</span>'"></span>`;
   }
   return `<span class="${cls} unavailable" title="${Language.current === 'ms' ? 'Logo tidak tersedia' : 'Logo unavailable'}"><span class="initials">${party.abbreviation || '?'}</span></span>`;
@@ -202,7 +211,7 @@ function politicianPhotoFrame(person, sizeClass) {
     const attr = person.image_attribution
       ? `<span class="card-meta" style="display:block;margin-top:0.3rem;font-size:0.72rem">${person.image_attribution}</span>` : '';
     return `<span class="${cls}-wrap" style="display:inline-flex;flex-direction:column">
-      <span class="${cls}"><img src="${person.photo_file}" alt="${Language.current === 'ms' ? 'Foto' : 'Photograph of'} ${person.full_name}" loading="lazy"
+      <span class="${cls}"><img src="${BASE_PATH}${person.photo_file}" alt="${Language.current === 'ms' ? 'Foto' : 'Photograph of'} ${person.full_name}" loading="lazy"
         onerror="this.outerHTML='<span class=\\'initials\\'>${initials}</span>'"></span>${attr}</span>`;
   }
   return `<span class="${cls}" title="${Language.current === 'ms' ? 'Foto tidak tersedia' : 'Photograph unavailable'}"><span class="initials">${initials}</span></span>`;
