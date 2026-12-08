@@ -1,0 +1,330 @@
+/* ============================================================
+   POLITIKUS — Bauhaus Design System (style.css)
+   Palette: Red #E53935 | Blue #2455A4 | Yellow #F4C542
+            Black #171717 | White #FFFFFF | Off-white #F5F2EA | Grey #777777
+   Philosophy: "Form follows function."
+   ============================================================ */
+
+:root {
+  --bh-red: #E53935;
+  --bh-blue: #2455A4;
+  --bh-yellow: #F4C542;
+  --bh-black: #171717;
+  --bh-white: #FFFFFF;
+  --bh-offwhite: #F5F2EA;
+  --bh-grey: #777777;
+  --bh-grey-light: #E5E1D8;
+  --bh-line: 2px solid var(--bh-black);
+
+  --font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans', 'Inter', system-ui, sans-serif;
+  --transition: 160ms ease;
+  --max-width: 1120px;
+  --radius: 0; /* Bauhaus: sharp corners */
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--bh-black);
+  background: var(--bh-offwhite);
+  line-height: 1.6;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-family);
+  color: var(--bh-black);
+  line-height: 1.1;
+  margin: 0 0 0.6rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+h1 { font-size: clamp(2.2rem, 5.4vw, 3.8rem); font-weight: 700; }
+h2 { font-size: clamp(1.6rem, 3.4vw, 2.4rem); }
+h3 { font-size: 1.15rem; }
+
+p { margin: 0 0 1rem; }
+
+a {
+  color: var(--bh-blue);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+a:hover { color: var(--bh-black); }
+
+img { max-width: 100%; }
+
+code {
+  font-family: ui-monospace, monospace;
+  background: var(--bh-grey-light);
+  padding: 0.1em 0.4em;
+  font-size: 0.9em;
+}
+
+.container {
+  width: min(100% - 2rem, var(--max-width));
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--bh-black);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  z-index: 100;
+}
+.skip-link:focus { left: 0; }
+
+/* Focus visibility */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid var(--bh-blue);
+  outline-offset: 2px;
+}
+
+/* ---------- Header: black bar with geometric brand + primary-colour nav states ---------- */
+.site-header {
+  background: var(--bh-black);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 4px solid var(--bh-red);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-block: 0.7rem;
+  min-height: 56px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #fff;
+  font-family: var(--font-family);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  font-size: 1.05rem;
+  flex-shrink: 0;
+  text-transform: uppercase;
+}
+.brand:hover { color: #fff; }
+
+/* Bauhaus triad mark: three stacked squares */
+.brand-mark {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 26px;
+  flex-shrink: 0;
+}
+.brand-mark::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 7px;
+  background: var(--bh-red);
+}
+.brand-mark::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 7px;
+  background: var(--bh-yellow);
+  box-shadow: 0 9px 0 0 var(--bh-blue);
+  margin-bottom: 9px;
+}
+
+.main-nav {
+  display: flex;
+  gap: 0;
+  margin-left: auto;
+  min-width: 0;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.main-nav::-webkit-scrollbar { display: none; }
+.main-nav a {
+  color: #cfcabe;
+  padding: 0.45rem 0.65rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  border-top: 3px solid transparent;
+  font-family: var(--font-family);
+}
+.main-nav a:hover { color: #fff; border-top-color: var(--bh-yellow); }
+.main-nav a.active { color: #fff; border-top-color: var(--bh-red); }
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: 0.25rem;
+  flex-shrink: 0;
+}
+
+/* ---------- Buttons: rectangular, bordered, primary-colour fills ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.4rem;
+  border-radius: 0;
+  border: 2px solid var(--bh-black);
+  font-family: var(--font-family);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition);
+  background: var(--bh-blue);
+  border-color: var(--bh-blue);
+  color: #fff;
+}
+.btn:hover { background: #1c4482; border-color: #1c4482; transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--bh-black); }
+.btn:active { transform: translate(0, 0); box-shadow: none; }
+
+.btn-red { background: var(--bh-red); border-color: var(--bh-red); }
+.btn-red:hover { background: #c22b28; border-color: #c22b28; }
+
+.btn-yellow { background: var(--bh-yellow); border-color: var(--bh-black); color: var(--bh-black); }
+.btn-yellow:hover { background: #e0b435; border-color: var(--bh-black); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--bh-black);
+  border: 2px solid var(--bh-black);
+}
+.btn-outline:hover { background: var(--bh-black); color: #fff; box-shadow: 4px 4px 0 var(--bh-red); }
+
+.btn-outline-light {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+.btn-outline-light:hover { background: #fff; color: var(--bh-black); box-shadow: 4px 4px 0 var(--bh-yellow); }
+
+.btn-icon {
+  padding: 0.5rem;
+  background: transparent;
+  color: #cfcabe;
+  border: 2px solid transparent;
+  border-radius: 0;
+}
+.btn-icon:hover { background: transparent; color: #fff; border-top-color: var(--bh-yellow); box-shadow: none; transform: none; }
+.btn-icon svg { width: 20px; height: 20px; }
+
+.lang-toggle {
+  background: var(--bh-red);
+  border: 2px solid var(--bh-red);
+  color: #fff;
+  min-width: 52px;
+  justify-content: center;
+  font-family: var(--font-family);
+}
+.lang-toggle:hover { background: #c22b28; border-color: #c22b28; box-shadow: 3px 3px 0 rgba(255,255,255,0.25); }
+
+.menu-toggle { display: none; }
+
+/* ---------- Footer: black, geometric column dividers ---------- */
+.site-footer {
+  background: var(--bh-black);
+  color: #cfcabe;
+  margin-top: 4rem;
+  padding: 3rem 0 1rem;
+  border-top: 4px solid var(--bh-blue);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.4fr;
+  gap: 2rem;
+}
+.footer-brand .brand-text { font-size: 1rem; }
+.footer-tagline { color: #fff; font-weight: 700; margin-top: 0.75rem; font-family: var(--font-family); }
+.footer-philosophy, .footer-legal { font-size: 0.85rem; color: #9a958a; }
+.site-footer h4 {
+  color: var(--bh-yellow);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+.site-footer nav a, .site-footer a {
+  display: block;
+  color: #cfcabe;
+  padding: 0.2rem 0;
+  font-size: 0.9rem;
+}
+.site-footer a:hover { color: var(--bh-yellow); }
+.footer-bottom {
+  border-top: 1px solid #3a3a3a;
+  margin-top: 2rem;
+  padding-block: 1rem;
+  font-size: 0.8rem;
+  color: #9a958a;
+}
+
+/* ---------- Search panel: black panel, ruled box ---------- */
+.search-panel {
+  padding-bottom: 1rem;
+}
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: transparent;
+  border: 2px solid #3a3a3a;
+  border-radius: 0;
+  padding: 0.4rem 0.9rem;
+}
+.search-box:focus-within { border-color: var(--bh-yellow); }
+.search-box svg { color: #cfcabe; width: 18px; height: 18px; flex-shrink: 0; }
+.search-box input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.4rem 0;
+}
+.search-box input::placeholder { color: #9a958a; }
+
+.search-filters {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.7rem;
+}
+
+.search-results { margin-top: 0.8rem; }
+.search-results .result-item {
+  display: block;
+  padding: 0.6rem 0.9rem;
+  border-left: 3px solid var(--bh-blue);
+  background: #1f1f1f;
+  margin-bottom: 0.4rem;
+  color: #e8e4da;
+}
+.search-results .result-item:hover { border-left-color: var(--bh-yellow); background: #262626; color: #fff; }
+.result-type {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--bh-yellow);
+  display: block;
+}

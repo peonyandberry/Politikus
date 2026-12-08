@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary build/test artifacts
+*.tmp
+data/*.tmp
+coverage/

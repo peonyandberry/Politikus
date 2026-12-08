@@ -1,0 +1,229 @@
+[
+  {
+    "id": "anwar-ibrahim",
+    "full_name": "Anwar bin Ibrahim",
+    "short_desc": {
+      "ms": "Perdana Menteri Malaysia ke-10 dan Ahli Parlimen Tambun.",
+      "en": "10th Prime Minister of Malaysia and Member of Parliament for Tambun."
+    },
+    "current": {
+      "party_id": "pkr",
+      "party_name": "Parti Keadilan Rakyat (PKR)",
+      "position_key": "role_pm",
+      "position": {
+        "ms": "Perdana Menteri Malaysia (sejak Nov 2022); Ahli Parlimen Tambun",
+        "en": "Prime Minister of Malaysia (since Nov 2022); Member of Parliament for Tambun"
+      },
+      "constituency": "Tambun (P075), Perak",
+      "state": "Perak"
+    },
+    "biography": {
+      "ms": "Anwar Ibrahim dilahirkan pada 10 Ogos 1947 di Cerok Tokun, Pulau Pinang. Beliau menjadi Menteri Kewangan (1991–1998) dan Timbalan Perdana Menteri (1993–1998) di bawah kerajaan BN, kemudian menjadi Ketua Pembangkang (2008–2015, 2018–2020) dan Perdana Menteri sejak November 2022 selepas PRU-15.",
+      "en": "Anwar Ibrahim was born on 10 August 1947 in Cerok Tokun, Penang. He served as Finance Minister (1991–1998) and Deputy Prime Minister (1993–1998) under the BN government, later as Leader of the Opposition (2008–2015, 2018–2020), and has been Prime Minister since November 2022 following GE15."
+    },
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "Portal Rasmi Perdana Menteri Malaysia",
+        "source_url": "https://www.pmo.gov.my/",
+        "published_date": null,
+        "last_verified": "2025-06"
+      },
+      {
+        "source_name": "Parlimen Malaysia — Ahli Parlimen",
+        "source_url": "https://www.parlimen.gov.my/",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "photo_file": "assets/images/politicians/anwar-ibrahim.jpg",
+    "image_attribution": "Photo: Muchlis Jr, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": "muhyiddin-yassin",
+    "full_name": "Muhyiddin bin Haji Yassin",
+    "short_desc": {
+      "ms": "Perdana Menteri Malaysia ke-8 (2020–2021) dan Presiden BERSATU.",
+      "en": "8th Prime Minister of Malaysia (2020–2021) and President of BERSATU."
+    },
+    "current": {
+      "party_id": "bersatu",
+      "party_name": "Parti Pribumi Bersatu Malaysia (BERSATU)",
+      "position_key": "role_opposition",
+      "position": {
+        "ms": "Pengerusi Perikatan Nasional; bekas Perdana Menteri",
+        "en": "Chairman of Perikatan Nasional; former Prime Minister"
+      },
+      "constituency": "Pagoh (P139), Johor (lost seat in GE15 2022)",
+      "state": "Johor"
+    },
+    "biography": {
+      "ms": "Muhyiddin Yassin dilahirkan pada 15 Mei 1947 di Muar, Johor. Beliau menjadi Timbalan Perdana Menteri (2009–2015), Menteri Dalam Negeri (2018–2020) di bawah kerajaan PH, Perdana Menteri (Mac 2020–Ogos 2021) dan kini Pengerusi Perikatan Nasional.",
+      "en": "Muhyiddin Yassin was born on 15 May 1947 in Muar, Johor. He served as Deputy Prime Minister (2009–2015), Home Minister (2018–2020) under the PH government, Prime Minister (March 2020–August 2021), and currently chairs Perikatan Nasional."
+    },
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "Wikipedia — Muhyiddin Yassin",
+        "source_url": "https://en.wikipedia.org/wiki/Muhyiddin_Yassin",
+        "published_date": null,
+        "last_verified": "2025-06"
+      },
+      {
+        "source_name": "Parlimen Malaysia",
+        "source_url": "https://www.parlimen.gov.my/",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "photo_file": "assets/images/politicians/muhyiddin-yassin.jpg",
+    "image_attribution": "Photo: U.S. Department of State, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": "ahmad-zahid-hamidi",
+    "full_name": "Ahmad Zahid bin Hamidi",
+    "short_desc": {
+      "ms": "Timbalan Perdana Menteri dan Presiden UMNO; Ahli Parlimen Bagan Datuk.",
+      "en": "Deputy Prime Minister and President of UMNO; Member of Parliament for Bagan Datuk."
+    },
+    "current": {
+      "party_id": "umno",
+      "party_name": "UMNO (Barisan Nasional)",
+      "position_key": "role_mp",
+      "position": {
+        "ms": "Timbalan Perdana Menteri (sejak Dis 2022); Ahli Parlimen Bagan Datuk",
+        "en": "Deputy Prime Minister (since Dec 2022); Member of Parliament for Bagan Datuk"
+      },
+      "constituency": "Bagan Datuk (P093), Perak",
+      "state": "Perak"
+    },
+    "biography": {
+      "ms": "Ahmad Zahid Hamidi dilahirkan pada 4 Januari 1953 di Bagan Datuk, Perak. Beliau menjadi Menteri Dalam Negeri (2013–2018), Timbalan Perdana Menteri (2015–2018), Presiden UMNO sejak 2018 dan Timbalan Perdana Menteri dalam kerajaan perpaduan sejak Disember 2022.",
+      "en": "Ahmad Zahid Hamidi was born on 4 January 1953 in Bagan Datuk, Perak. He served as Home Minister (2013–2018), Deputy Prime Minister (2015–2018), has led UMNO since 2018, and has been Deputy Prime Minister in the unity government since December 2022."
+    },
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "Parlimen Malaysia — Ahli Parlimen",
+        "source_url": "https://www.parlimen.gov.my/",
+        "published_date": null,
+        "last_verified": "2025-06"
+      },
+      {
+        "source_name": "Wikipedia — Ahmad Zahid Hamidi",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmad_Zahid_Hamidi",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "photo_file": "assets/images/politicians/ahmad-zahid-hamidi.jpg",
+    "image_attribution": "Photo: thaigov, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+    "id": "shafie-apdal",
+    "full_name": "Shafie bin Apdal",
+    "short_desc": {
+      "ms": "Presiden Parti Warisan Sabah; bekas Ketua Menteri Sabah.",
+      "en": "President of Parti Warisan Sabah; former Chief Minister of Sabah."
+    },
+    "current": {
+      "party_id": "warisan",
+      "party_name": "Parti Warisan Sabah (WARISAN)",
+      "position_key": "role_mp",
+      "position": {
+        "ms": "Ahli Parlimen Semporna; Presiden Warisan",
+        "en": "Member of Parliament for Semporna; President of Warisan"
+      },
+      "constituency": "Semporna (P185), Sabah",
+      "state": "Sabah"
+    },
+    "biography": {
+      "ms": "Shafie Apdal dilahirkan pada 20 Oktober 1957 di Semporna, Sabah. Beliau menjadi Menteri Pembangunan Luar Bandar dan Wilayah (2009–2015), Ketua Menteri Sabah (2018–2020) dan kini Presiden Warisan serta Ahli Parlimen Semporna.",
+      "en": "Shafie Apdal was born on 20 October 1957 in Semporna, Sabah. He served as Minister of Rural and Regional Development (2009–2015), Chief Minister of Sabah (2018–2020), and is currently President of Warisan and MP for Semporna."
+    },
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "Parlimen Malaysia — Ahli Parlimen",
+        "source_url": "https://www.parlimen.gov.my/",
+        "published_date": null,
+        "last_verified": "2025-06"
+      },
+      {
+        "source_name": "Wikipedia — Shafie Apdal",
+        "source_url": "https://en.wikipedia.org/wiki/Shafie_Apdal",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "photo_file": "assets/images/politicians/shafie-apdal.jpg",
+    "image_attribution": "Photo: Andy Lee. T. C, CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": "abang-johari",
+    "full_name": "Abang Abdul Rahman Zohari bin Abang Openg",
+    "short_desc": {
+      "ms": "Premier Sarawak dan Pengerusi GPS.",
+      "en": "Premier of Sarawak and Chairman of GPS."
+    },
+    "current": {
+      "party_id": "gps",
+      "party_name": "Gabungan Parti Sarawak (GPS) — Parti Gabungan Rakyat Sarawak (PBB)",
+      "position_key": "role_mp",
+      "position": {
+        "ms": "Premier (Ketua Menteri) Sarawak (sejak 2017)",
+        "en": "Premier (Chief Minister) of Sarawak (since 2017)"
+      },
+      "constituency": "Satok (State constituency), Sarawak",
+      "state": "Sarawak"
+    },
+    "biography": {
+      "ms": "Abang Johari Openg dilahirkan pada 4 Ogos 1949 di Kuching, Sarawak. Beliau menjadi Menteri Perumahan dan Pelancongan di peringkat negeri sebelum dilantik sebagai Ketua Menteri Sarawak pada Januari 2017 menggantikan Adenan Satem, dan digelar Premier selepas 2022.",
+      "en": "Abang Johari Openg was born on 4 August 1949 in Kuching, Sarawak. He served as state Housing and Tourism Minister before becoming Chief Minister of Sarawak in January 2017, succeeding Adenan Satem; the post was renamed Premier in 2022."
+    },
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "Wikipedia — Abang Johari Openg",
+        "source_url": "https://en.wikipedia.org/wiki/Abang_Johari_Openg",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "photo_file": "assets/images/politicians/abang-johari.jpg",
+    "image_attribution": "Photo: Universiti Malaysia Sarawak, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+    "id": "sample-candidate-2026",
+    "full_name": "[Contoh / Sample] Ahmad Faizal bin Abdullah",
+    "short_desc": {
+      "ms": "REKOD CONTOH — untuk demonstrasi susun atur sahaja. Bukan data sebenar.",
+      "en": "SAMPLE RECORD — for layout demonstration only. Not real data."
+    },
+    "current": {
+      "party_id": null,
+      "party_name": null,
+      "position_key": "role_mp",
+      "position": {
+        "ms": "Rekod contoh — jawatan tidak sebenar",
+        "en": "Sample record — position not real"
+      },
+      "constituency": null,
+      "state": null
+    },
+    "biography": {
+      "ms": "Ini rekod contoh yang diletakkan bagi menunjukkan bagaimana direktori paparkan profil yang belum disemak atau belum lengkap. Rekod sebenar akan menggantikannya apabila data disahkan.",
+      "en": "This sample record demonstrates how the directory displays unverified or incomplete profiles. It will be replaced when verified data is available."
+    },
+    "verification_status": "unverified",
+    "last_verified": null,
+    "sources": [],
+    "photo_file": null,
+    "image_attribution": null
+  }
+]

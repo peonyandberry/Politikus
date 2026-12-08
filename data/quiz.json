@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "title": { "ms": "Kuiz Pengetahuan Politik Malaysia", "en": "Malaysian Political Knowledge Quiz" },
+    "note": {
+      "ms": "Soalan menguji fakta tentang sistem politik Malaysia, bukan pilihan politik.",
+      "en": "Questions test facts about Malaysia's political system, not political preference."
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "question": {
+        "ms": "Siapakah Ketua Negara Malaysia secara rasmi?",
+        "en": "Who is Malaysia's official head of state?"
+      },
+      "options": {
+        "ms": ["Perdana Menteri", "Yang di-Pertuan Agong", "Yang Dipertua Dewan Rakyat", "Ketua Hakim Negara"],
+        "en": ["The Prime Minister", "The Yang di-Pertuan Agong", "The Speaker of the Dewan Rakyat", "The Chief Justice"]
+      },
+      "answer_index": 1,
+      "explanation": {
+        "ms": "Yang di-Pertuan Agong ialah Ketua Negara Malaysia mengikut Perlembagaan Persekutuan, dipilih secara berputar dari kalangan 9 Raja Melayu bagi tempoh 5 tahun. Perdana Menteri pula ialah ketua kerajaan.",
+        "en": "The Yang di-Pertuan Agong is Malaysia's head of state under the Federal Constitution, elected on a rotating basis from among the nine Malay Rulers for five-year terms. The Prime Minister is head of government."
+      },
+      "topic": "institutions"
+    },
+    {
+      "id": "q2",
+      "question": {
+        "ms": "Berapakah bilangan kerusi Parlimen dalam Dewan Rakyat selepas PRU-15 (2022)?",
+        "en": "How many seats are there in the Dewan Rakyat as of GE15 (2022)?"
+      },
+      "options": {
+        "ms": ["200", "222", "240", "189"],
+        "en": ["200", "222", "240", "189"]
+      },
+      "answer_index": 1,
+      "explanation": {
+        "ms": "Dewan Rakyat mempunyai 222 kerusi persekutuan yang dipertandingkan dalam pilihan raya umum.",
+        "en": "The Dewan Rakyat has 222 federal seats contested in general elections."
+      },
+      "topic": "parliament"
+    },
+    {
+      "id": "q3",
+      "question": {
+        "ms": "Berapakah tempoh maksimum penggal Parlimen sebelum pilihan raya umum perlu diadakan?",
+        "en": "What is the maximum term of Parliament before a general election must be held?"
+      },
+      "options": {
+        "ms": ["3 tahun", "4 tahun", "5 tahun", "6 tahun"],
+        "en": ["3 years", "4 years", "5 years", "6 years"]
+      },
+      "answer_index": 2,
+      "explanation": {
+        "ms": "Parlimen dibubarkan secara automatik selepas lima tahun dari mesyuarat pertama, melainkan dibubarkan lebih awal oleh Yang di-Pertuan Agong atas nasihat Perdana Menteri.",
+        "en": "Parliament automatically dissolves five years after its first sitting, unless dissolved earlier by the Yang di-Pertuan Agong on the Prime Minister's advice."
+      },
+      "topic": "parliament"
+    },
+    {
+      "id": "q4",
+      "question": {
+        "ms": "Apakah badan yang menguruskan pilihan raya di Malaysia?",
+        "en": "Which body conducts elections in Malaysia?"
+      },
+      "options": {
+        "ms": ["Suruhanjaya Perkhidmatan Awam (SPA)", "Suruhanjaya Pilihan Raya (SPR)", "Jabatan Pendaftaran Negara (JPN)", "Kementerian Dalam Negeri (KDN)"],
+        "en": ["Public Services Commission (SPA)", "Election Commission (SPR)", "National Registration Department (JPN)", "Ministry of Home Affairs (KDN)"]
+      },
+      "answer_index": 1,
+      "explanation": {
+        "ms": "Suruhanjaya Pilihan Raya (SPR) ditubuhkan di bawah Perkara 114 Perlembagaan Persekutuan untuk menguruskan pilihan raya umum, negeri dan kecil.",
+        "en": "The Election Commission (SPR), established under Article 114 of the Federal Constitution, conducts general, state and by-elections."
+      },
+      "topic": "elections"
+    },
+    {
+      "id": "q5",
+      "question": {
+        "ms": "Apakah sistem undian yang digunakan untuk memilih Ahli Parlimen Malaysia?",
+        "en": "What voting system is used to elect Malaysian Members of Parliament?"
+      },
+      "options": {
+        "ms": ["Perwakilan berkadar (proportional representation)", "Undi selepas purata (first-past-the-post)", "Undi boleh pindah (single transferable vote)", "Undian dua pusingan"],
+        "en": ["Proportional representation", "First-past-the-post", "Single transferable vote", "Two-round voting"]
+      },
+      "answer_index": 1,
+      "explanation": {
+        "ms": "Malaysia menggunakan sistem undi selepas purata: calon dengan undi terbanyak dalam setiap kawasan menang, walaupun tanpa majoriti mutlak.",
+        "en": "Malaysia uses first-past-the-post: the candidate with the most votes in each constituency wins, even without an absolute majority."
+      },
+      "topic": "elections"
+    },
+    {
+      "id": "q6",
+      "question": {
+        "ms": "Dalam pilihan raya umum 2018, gabungan yang mana menamatkan pemerintahan Barisan Nasional yang berlangsung sejak merdeka?",
+        "en": "In the 2018 general election, which coalition ended Barisan Nasional's rule that had lasted since independence?"
+      },
+      "options": {
+        "ms": ["Pakatan Harapan", "Gagasan Sejahtera", "Gabungan Parti Sarawak", "Parti Warisan Sabah"],
+        "en": ["Pakatan Harapan", "Gagasan Sejahtera", "Gabungan Parti Sarawak", "Parti Warisan Sabah"]
+      },
+      "answer_index": 0,
+      "explanation": {
+        "ms": "Pakatan Harapan memenangi PRU-14 (9 Mei 2018) dengan 121 kerusi, menamatkan 61 tahun pemerintahan BN di peringkat persekutuan.",
+        "en": "Pakatan Harapan won GE14 (9 May 2018) with 121 seats, ending 61 years of BN federal rule."
+      },
+      "topic": "parties"
+    },
+    {
+      "id": "q7",
+      "question": {
+        "ms": "Dewan Negara terdiri daripada berapa orang senator?",
+        "en": "How many senators sit in the Dewan Negara?"
+      },
+      "options": {
+        "ms": ["60", "70", "80", "222"],
+        "en": ["60", "70", "80", "222"]
+      },
+      "answer_index": 1,
+      "explanation": {
+        "ms": "Dewan Negara mempunyai 70 ahli: 26 dipilih oleh badan perundangan negeri (2 setiap negeri) dan 44 dilantik oleh Yang di-Pertuan Agong.",
+        "en": "The Dewan Negara has 70 members: 26 elected by state legislative assemblies (2 per state) and 44 appointed by the Yang di-Pertuan Agong."
+      },
+      "topic": "parliament"
+    },
+    {
+      "id": "q8",
+      "question": {
+        "ms": "Umur minimum untuk menjadi pemilih automatik dalam daftar pemilih Malaysia ialah?",
+        "en": "The minimum age for automatic voter registration in Malaysia is?"
+      },
+      "options": {
+        "ms": ["16 tahun", "18 tahun", "21 tahun", "20 tahun"],
+        "en": ["16 years", "18 years", "21 years", "20 years"]
+      },
+      "answer_index": 1,
+      "explanation": {
+        "ms": "Pindaan Perlembagaan 2019 menurunkan umur pengundian daripada 21 kepada 18 tahun dan melaksanakan pendaftaran pemilih automatik (AVR) mulai 2021.",
+        "en": "A 2019 constitutional amendment lowered the voting age from 21 to 18 and introduced automatic voter registration (AVR) from 2021."
+      },
+      "topic": "elections"
+    },
+    {
+      "id": "q9",
+      "question": {
+        "ms": "Apakah itu 'kerajaan perpaduan' (unity government) yang dibentuk selepas PRU-15?",
+        "en": "What is the 'unity government' formed after GE15?"
+      },
+      "options": {
+        "ms": ["Kerajaan satu parti sahaja", "Kerajaan campuran melibatkan gabungan yang pernah bertanding menentang satu sama lain", "Kerajaan sementara tanpa menteri", "Kerajaan yang dipilih oleh Dewan Negara"],
+        "en": ["A single-party government", "A coalition government involving blocs that had contested against each other", "A caretaker government without ministers", "A government elected by the Senate"]
+      },
+      "answer_index": 1,
+      "explanation": {
+        "ms": "Selepas PRU-15 menghasilkan parlimen tergantung, Yang di-Pertuan Agong melantik Anwar Ibrahim sebagai Perdana Menteri dengan sokongan gabungan yang lebih luas (PH, BN, GPS dan lain-lain) — diistilahkan sebagai kerajaan perpaduan.",
+        "en": "After GE15 produced a hung parliament, the Yang di-Pertuan Agong appointed Anwar Ibrahim as Prime Minister with the support of a broader alliance (PH, BN, GPS and others) — termed a unity government."
+      },
+      "topic": "institutions"
+    },
+    {
+      "id": "q10",
+      "question": {
+        "ms": "Bidang kuasa mana yang biasanya berada di bawah kerajaan NEGERI (bukan persekutuan)?",
+        "en": "Which jurisdiction normally falls under STATE government (not federal)?"
+      },
+      "options": {
+        "ms": ["Pertahanan negara", "Tanah dan perhutanan", "Kesihatan awam", "Pendidikan nasional"],
+        "en": ["National defence", "Land and forestry", "Public health", "National education"]
+      },
+      "answer_index": 1,
+      "explanation": {
+        "ms": "Mengikut Senarai Kesembilan Perlembagaan, tanah, perhutanan dan hal berkaitan agama Islam ada dalam bidang kuasa negeri. Pertahanan, pendidikan dan kesihatan adalah perkara persekutuan.",
+        "en": "Under the Ninth Schedule of the Constitution, land, forestry and Islamic religion matters fall under state jurisdiction. Defence, education and health are federal matters."
+      },
+      "topic": "government"
+    }
+  ]
+}

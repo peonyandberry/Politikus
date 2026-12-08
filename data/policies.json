@@ -1,0 +1,201 @@
+[
+  {
+    "id": "policy-rce-education",
+    "title": {
+      "ms": "Pelaksanaan Roadmap RCE 2030 (Rural Community Education)",
+      "en": "Implementation of the Education Roadmap (Malaysia Education Blueprint)"
+    },
+    "category": "education",
+    "proposer": "Kementerian Pendidikan Malaysia (Ministry of Education Malaysia)",
+    "short_desc": {
+      "ms": "Blueprint pendidikan nasional 2013–2025 yang menjadi dasar pendidikan kerajaan.",
+      "en": "The 2013–2025 national education blueprint, the federal government's framework education policy."
+    },
+    "description": {
+      "ms": "Pelan Pembangunan Pendidikan Malaysia (PPPM) 2013–2025 ialah dasar kerajaan yang telah dilaksanakan, bertujuan meningkatkan kualiti pendidikan melalui 11 peralihan sistem dan lima aspirasi murid. Status: dilaksanakan, dengan kajian semula berkala oleh KPM.",
+      "en": "The Malaysia Education Blueprint 2013–2025 is an implemented government policy aimed at improving education quality through 11 system shifts and five student aspirations. Status: implemented, with periodic reviews by the Ministry of Education."
+    },
+    "document_type": "implemented",
+    "status": "implemented",
+    "published_date": "2013-09",
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "Kementerian Pendidikan Malaysia — Pelan Pembangunan Pendidikan", "source_url": "https://www.moe.gov.my/", "published_date": "2013-09", "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "policy-rm-cash-transfer",
+    "title": {
+      "ms": "Program Bantuan Sosial Rahmah (STR / Sumbangan Tunai Rahmah)",
+      "en": "Rahmah Cash Assistance Programme (STR)"
+    },
+    "category": "economy",
+    "proposer": "Kementerian Pembangunan Wanita, Keluarga dan Pembangunan Masyarakat",
+    "short_desc": {
+      "ms": "Program bantuan tunai berkala kepada golongan B40, lanjut usia dan miskin bandar.",
+      "en": "A periodic cash assistance programme for B40 groups, senior citizens and the urban poor."
+    },
+    "description": {
+      "ms": "STR (sebelum ini BSH) ialah dasar bantuan tunai kerajaan persekutuan yang berterusan melalui belanjawan tahunan. Status: sedang dilaksanakan.",
+      "en": "STR (formerly BSH) is a federal cash transfer policy continuing through annual budgets. Status: in progress."
+    },
+    "document_type": "implemented",
+    "status": "ongoing",
+    "published_date": "2023",
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "Portal Rasmi Belanjawan Malaysia", "source_url": "https://belanjawan.mof.gov.my/", "published_date": null, "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "policy-madani-economy",
+    "title": {
+      "ms": "Ekonomi MADANI",
+      "en": "The MADANI Economy"
+    },
+    "category": "economy",
+    "proposer": "Kementerian Ekonomi (Ministry of Economy)",
+    "short_desc": {
+      "ms": "Kerangka ekonomi kerajaan perpaduan yang dilancarkan pada 2023.",
+      "en": "The unity government's economic framework launched in 2023."
+    },
+    "description": {
+      "ms": "Panduan Ekonomi MADANI ialah kerangka ekonomi 2023–2035 yang menggarisk tujuh nilai MADANI dan sasaran ekonomi. Status: dilaksanakan sebagai dokumen polisi kerajaan.",
+      "en": "The MADANI Economy handbook is the 2023–2035 economic framework outlining seven MADANI values and economic targets. Status: implemented as a government policy document."
+    },
+    "document_type": "implemented",
+    "status": "implemented",
+    "published_date": "2023-07",
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "Kementerian Ekonomi — Ekonomi MADANI", "source_url": "https://ekonomi.gov.my/", "published_date": "2023-07", "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "policy-nhai",
+    "title": {
+      "ms": "Dasar Kecerdasan Buatan Negara (AI Malaysia)",
+      "en": "National Artificial Intelligence Policy (Malaysia)"
+    },
+    "category": "tech",
+    "proposer": "Kementerian Sains, Teknologi dan Inovasi (MOSTI)",
+    "short_desc": {
+      "ms": "Dasar dan cadangan kerangka pemerintahan AI di Malaysia.",
+      "en": "Malaysia's policy and framework proposal for AI governance."
+    },
+    "description": {
+      "ms": "Malaysia sedang membangun dasar dan tata kelola kecerdasan buatan termasuk garis panduan MOSTI dan inisiatif nasional berkaitan AI. Status: sebahagian dilaksanakan, sebahagian masih cadangan — semak dokumen MOSTI untuk terkini.",
+      "en": "Malaysia is developing AI policy and governance, including MOSTI guidelines and national AI initiatives. Status: partially implemented, partially proposed — see MOSTI documents for current details."
+    },
+    "document_type": "proposed",
+    "status": "proposed",
+    "published_date": null,
+    "verification_status": "needs_review",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "MOSTI — Malaysia AI Guidelines", "source_url": "https://www.mosti.gov.my/", "published_date": null, "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "policy-rumah-mampu-milik",
+    "title": {
+      "ms": "Program Perumahan Mampu Milik (Rumah Mesra Rakyat / PR1MA)",
+      "en": "Affordable Housing Programmes (Rumah Mesra Rakyat / PR1MA)"
+    },
+    "category": "housing",
+    "proposer": "Kementerian Perumahan dan Kerajaan Tempatan (KPKT)",
+    "short_desc": {
+      "ms": "Program kerajaan untuk memperluas bekalan perumahan mampu milik.",
+      "en": "Government programmes expanding affordable housing supply."
+    },
+    "description": {
+      "ms": "Beberapa program perumahan mampu milik dikendalikan melalui KPKT dan agensi (PR1MA, Rumah Mesra Rakyat). Status: sedang dilaksanakan melalui belanjawan tahunan.",
+      "en": "Several affordable housing programmes are administered through KPKT and agencies (PR1MA, Rumah Mesra Rakyat). Status: in progress through annual budgets."
+    },
+    "document_type": "implemented",
+    "status": "ongoing",
+    "published_date": null,
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "Kementerian Perumahan dan Kerajaan Tempatan", "source_url": "https://www.kpkt.gov.my/", "published_date": null, "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "policy-mrt",
+    "title": {
+      "ms": "Pembangunan Pengangkutan Awam Klang Valley (MRT / LRT)",
+      "en": "Klang Valley Public Transport Development (MRT / LRT)"
+    },
+    "category": "transport",
+    "proposer": "Kementerian Pengangkutan; MRT Corp",
+    "short_desc": {
+      "ms": "Projek jaringan transit massa dalam Lembah Klang.",
+      "en": "Mass transit network projects in the Klang Valley."
+    },
+    "description": {
+      "ms": "Projek MRT Sungai Buloh–Kajang (2017) dan Sungai Buloh–Serdang–Putrajaya (2023) merupakan dasar pembangunan pengangkutan awam yang telah dilaksanakan. Status: implemented (narrower works completed); pindaan dan sambungan jaringan masih berterusan.",
+      "en": "The Sungai Buloh–Kajang (2017) and Sungai Buloh–Serdang–Putrajaya (2023) MRT lines are implemented public transport policy. Status: implemented; network expansion continues."
+    },
+    "document_type": "implemented",
+    "status": "implemented",
+    "published_date": "2023",
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "MRT Corp", "source_url": "https://www.mrt.com.my/", "published_date": null, "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "policy-renewable-energy",
+    "title": {
+      "ms": "Peta Jalan Tenaga Boleh Baharu (RE) Negara",
+      "en": "National Renewable Energy Roadmap"
+    },
+    "category": "environment",
+    "proposer": "Kementerian Tenaga dan Transformasi Alam (KETSA) / SEDA",
+    "short_desc": {
+      "ms": "Kerangka dasar tenaga boleh baharu negara dalam peralihan tenaga.",
+      "en": "National renewable energy policy framework within the energy transition."
+    },
+    "description": {
+      "ms": "Dasar tenaga boleh baharu negara termasuk sasaran kapasiti RE dan program seperti NEM dan LSS. Status: sedang dilaksanakan dalam kerangka National Energy Transition Roadmap (NETR) 2023.",
+      "en": "National renewable energy policy includes RE capacity targets and programmes such as NEM and LSS. Status: in progress within the National Energy Transition Roadmap (NETR) 2023."
+    },
+    "document_type": "implemented",
+    "status": "ongoing",
+    "published_date": "2023",
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "SEDA Malaysia", "source_url": "https://www.seda.gov.my/", "published_date": null, "last_verified": "2025-06" },
+      { "source_name": "National Energy Transition Roadmap (NETR)", "source_url": "https://www.nrecc.gov.my/", "published_date": "2023", "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "policy-sample-manifesto-2026",
+    "title": {
+      "ms": "[Contoh / Sample] Cadangan Pendidikan Percuma IPT",
+      "en": "[Sample] Proposal for Free Public Higher Education"
+    },
+    "category": "education",
+    "proposer": null,
+    "short_desc": {
+      "ms": "REKOD CONTOH — cadangan manifesto untuk demonstrasi paparan sahaja.",
+      "en": "SAMPLE RECORD — manifesto proposal shown for demonstration only."
+    },
+    "description": {
+      "ms": "Ini rekod contoh yang menunjukkan bagaimana cadangan manifesto parti dipaparkan berbeza daripada dasar kerajaan yang dilaksanakan. Ia bukan dasar sebenar dan tidak boleh dianggap sebagai komitmen mana-mana parti.",
+      "en": "This sample record shows how a party manifesto proposal is displayed differently from an implemented government policy. It is not a real policy and must not be read as any party's commitment."
+    },
+    "document_type": "manifesto",
+    "status": "manifesto",
+    "published_date": null,
+    "verification_status": "unverified",
+    "last_verified": null,
+    "sources": []
+  }
+]

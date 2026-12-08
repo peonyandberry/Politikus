@@ -1,0 +1,112 @@
+{
+  "note": "Historical general election results. These are educational records and do not represent current seat allocation in Parliament.",
+  "elections": [
+    {
+      "id": "ge15",
+      "name": {
+        "ms": "Pilihan Raya Umum ke-15 (PRU-15)",
+        "en": "15th General Election (GE15)"
+      },
+      "date": "2022-11-19",
+      "type": "general",
+      "seats_contested": 222,
+      "turnout_percent": 74.57,
+      "outcome": {
+        "ms": "Parlimen tergantung (hung parliament) — tiada gabungan mencapai majoriti 112 kerusi. Kerajaan perpaduan ditubuhkan di bawah Anwar Ibrahim (PH) dengan sokongan BN, GPS dan parti lain.",
+        "en": "Hung parliament — no coalition won the 112-seat majority. A unity government was formed under Anwar Ibrahim (PH) with support from BN, GPS and other parties."
+      },
+      "results": [
+        { "bloc": "Pakatan Harapan", "seats": 82 },
+        { "bloc": "Perikatan Nasional", "seats": 74 },
+        { "bloc": "Barisan Nasional", "seats": 30 },
+        { "bloc": "Gabungan Parti Sarawak", "seats": 23 },
+        { "bloc": "Warisan", "seats": 3 },
+        { "bloc": "Others / Independents", "seats": 10 }
+      ],
+      "verification_status": "verified",
+      "last_verified": "2025-06",
+      "sources": [
+        { "source_name": "Suruhanjaya Pilihan Raya Malaysia — PRU-15 keputusan rasmi", "source_url": "https://spr.gov.my/", "published_date": "2022-11", "last_verified": "2025-06" },
+        { "source_name": "ElectionData.MY — GE15", "source_url": "https://electiondata.my/", "published_date": null, "last_verified": "2025-06" }
+      ]
+    },
+    {
+      "id": "ge14",
+      "name": {
+        "ms": "Pilihan Raya Umum ke-14 (PRU-14)",
+        "en": "14th General Election (GE14)"
+      },
+      "date": "2018-05-09",
+      "type": "general",
+      "seats_contested": 222,
+      "turnout_percent": 82.32,
+      "outcome": {
+        "ms": "Pakatan Harapan memenangi 121 kerusi dan menamatkan 61 tahun pemerintahan Barisan Nasional; kerajaan PH di bawah Mahathir Mohamad terbentuk pada 10 Mei 2018.",
+        "en": "Pakatan Harapan won 121 seats, ending 61 years of Barisan Nasional rule; a PH government under Mahathir Mohamad was formed on 10 May 2018."
+      },
+      "results": [
+        { "bloc": "Pakatan Harapan", "seats": 121 },
+        { "bloc": "Barisan Nasional", "seats": 79 },
+        { "bloc": "PAS", "seats": 18 },
+        { "bloc": "Warisan + others", "seats": 4 }
+      ],
+      "verification_status": "verified",
+      "last_verified": "2025-06",
+      "sources": [
+        { "source_name": "SPR — PRU-14 keputusan rasmi", "source_url": "https://spr.gov.my/", "published_date": "2018-05", "last_verified": "2025-06" },
+        { "source_name": "ElectionData.MY — GE14", "source_url": "https://electiondata.my/", "published_date": null, "last_verified": "2025-06" }
+      ]
+    },
+    {
+      "id": "ge13",
+      "name": {
+        "ms": "Pilihan Raya Umum ke-13 (PRU-13)",
+        "en": "13th General Election (GE13)"
+      },
+      "date": "2013-05-05",
+      "type": "general",
+      "seats_contested": 222,
+      "turnout_percent": 84.84,
+      "outcome": {
+        "ms": "Barisan Nasional mengekalkan kerajaan dengan 133 kerusi; Pakatan Rakyat memenangi 89 kerusi dan majoriti undi popular (49.9%).",
+        "en": "Barisan Nasional retained government with 133 seats; Pakatan Rakyat won 89 seats and the popular vote majority (49.9%)."
+      },
+      "results": [
+        { "bloc": "Barisan Nasional", "seats": 133 },
+        { "bloc": "Pakatan Rakyat", "seats": 89 }
+      ],
+      "verification_status": "verified",
+      "last_verified": "2025-06",
+      "sources": [
+        { "source_name": "SPR — PRU-13 keputusan rasmi", "source_url": "https://spr.gov.my/", "published_date": "2013-05", "last_verified": "2025-06" },
+        { "source_name": "ElectionData.MY — GE13", "source_url": "https://electiondata.my/", "published_date": null, "last_verified": "2025-06" }
+      ]
+    }
+  ],
+  "election_types": [
+    {
+      "id": "pru",
+      "title": { "ms": "Pilihan Raya Umum (PRU)", "en": "General Election (GE/PRU)" },
+      "desc": {
+        "ms": "Diadakan sekurang-kurangnya setiap lima tahun untuk memilih 222 Ahli Parlimen Dewan Rakyat. Kerajaan persekutuan dibentuk oleh gabungan yang menguasai majoriti kerusi.",
+        "en": "Held at least every five years to elect the 222 members of the Dewan Rakyat. The federal government is formed by the coalition that wins a majority of seats."
+      }
+    },
+    {
+      "id": "prn",
+      "title": { "ms": "Pilihan Raya Negeri (PRN)", "en": "State Election (PRN)" },
+      "desc": {
+        "ms": "Memilih ahli Dewan Undangan Negeri (DUN). PRN boleh diadakan bersama PRU atau berasingan (contoh: PRN Sabah 2020, PRN Sarawak 2021).",
+        "en": "Elects members of the State Legislative Assembly (DUN). State elections can be held together with a general election or separately (e.g. Sabah 2020, Sarawak 2021)."
+      }
+    },
+    {
+      "id": "by-election",
+      "title": { "ms": "Pilihan Raya Kecil", "en": "By-Election" },
+      "desc": {
+        "ms": "Diadakan apabila kerusi Parlimen atau DUN kosong akibat kematian, peletakan jawatan atau pembatalan kelayakan.",
+        "en": "Held when a parliamentary or state seat becomes vacant due to death, resignation or disqualification."
+      }
+    }
+  ]
+}

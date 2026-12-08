@@ -1,0 +1,509 @@
+[
+  {
+    "id": "umno",
+    "name": "Pertubuhan Kebangsaan Melayu Bersatu (United Malays National Organisation)",
+    "abbreviation": "UMNO",
+    "founded_year": 1946,
+    "coalition": "Barisan Nasional (Barisan Nasional was formed in 1973; UMNO was a founding component of the earlier Alliance Party in 1955)",
+    "current_status_note": "Component party of Barisan Nasional; part of the federal unity government coalition since 2022 (needs re-verification against latest official statements).",
+    "leader": {
+      "name": "Ahmad Zahid Hamidi",
+      "position": "President",
+      "last_verified": "2025-06"
+    },
+    "website": "https://www.umno-online.my/",
+    "short_desc": {
+      "ms": "Parti politik Melayu tertua di Malaysia, ditubuhkan pada 1946 bagi menentang Malayan Union. Parti teras Barisan Nasional.",
+      "en": "Malaysia's oldest Malay-based political party, founded in 1946 in response to the Malayan Union. Core component of Barisan Nasional."
+    },
+    "description": {
+      "ms": "UMNO ditubuhkan pada 11 Mei 1946 oleh persatuan Melayu sebagai reaksi kepada cadangan Malayan Union. Parti ini memimpin gabungan Perikatan (1955) dan kemudian Barisan Nasional (1973), dan menjadi parti pemerintah persekutuan dari 1955 hingga 2018. Selepas PRU-15 (2022), UMNO menjadi komponen BN dalam kerajaan perpaduan.",
+      "en": "UMNO was founded on 11 May 1946 by Malay associations in response to the proposed Malayan Union. It led the Alliance coalition (1955) and later Barisan Nasional (1973), and was the dominant federal governing party from 1955 to 2018. After GE15 (2022), UMNO sits within BN in the federal unity government."
+    },
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "UMNO official website",
+        "source_url": "https://www.umno-online.my/",
+        "published_date": null,
+        "last_verified": "2025-06"
+      },
+      {
+        "source_name": "Wikipedia — United Malays National Organisation",
+        "source_url": "https://en.wikipedia.org/wiki/United_Malays_National_Organisation",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/umno.png"
+  },
+  {
+    "id": "mca",
+    "name": "Persatuan Cina Malaysia (Malaysian Chinese Association)",
+    "abbreviation": "MCA",
+    "founded_year": 1949,
+    "coalition": "Barisan Nasional (founding component; formerly Alliance Party)",
+    "current_status_note": "Component party of Barisan Nasional; part of the federal unity government coalition since 2022 (needs re-verification).",
+    "leader": {
+      "name": "Wee Ka Siong",
+      "position": "President",
+      "last_verified": "2025-06"
+    },
+    "website": "https://www.mca.org.my/",
+    "short_desc": {
+      "ms": "Parti berasaskan komuniti Cina, ditubuhkan pada 1949. Komponen asas Perikatan dan Barisan Nasional.",
+      "en": "A Chinese-community based party founded in 1949. Founding component of the Alliance and Barisan Nasional."
+    },
+    "description": {
+      "ms": "MCA ditubuhkan pada Februari 1949 oleh Tan Cheng Lock sebagai organisasi kebajikan komuniti Cina sebelum menjadi parti politik. Ia ahli gabungan Perikatan dan kemudian Barisan Nasional.",
+      "en": "MCA was founded in February 1949 by Tan Cheng Lock, initially as a Chinese community welfare body before becoming a political party. It has been a member of the Alliance and later Barisan Nasional coalitions."
+    },
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "MCA official website",
+        "source_url": "https://www.mca.org.my/",
+        "published_date": null,
+        "last_verified": "2025-06"
+      },
+      {
+        "source_name": "Wikipedia — Malaysian Chinese Association",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_Association",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/mca.png"
+  },
+  {
+    "id": "mic",
+    "name": "Kongres India Malaysia (Malaysian Indian Congress)",
+    "abbreviation": "MIC",
+    "founded_year": 1946,
+    "coalition": "Barisan Nasional (founding component; formerly Alliance Party)",
+    "current_status_note": "Component party of Barisan Nasional; part of the federal unity government coalition since 2022 (needs re-verification).",
+    "leader": {
+      "name": null,
+      "position": "President",
+      "last_verified": null
+    },
+    "website": "https://www.mic.org.my/",
+    "short_desc": {
+      "ms": "Parti berasaskan komuniti India, ditubuhkan pada 1946. Komponen asas Perikatan dan Barisan Nasional.",
+      "en": "An Indian-community based party founded in 1946. Founding component of the Alliance and Barisan Nasional."
+    },
+    "description": {
+      "ms": "MIC ditubuhkan pada Ogos 1946 dan menyertai Perikatan pada 1955. Ia komponen tetap Barisan Nasional.",
+      "en": "MIC was founded in August 1946 and joined the Alliance in 1955. It has been a fixed component of Barisan Nasional."
+    },
+    "verification_status": "needs_review",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "MIC official website",
+        "source_url": "https://www.mic.org.my/",
+        "published_date": null,
+        "last_verified": "2025-06"
+      },
+      {
+        "source_name": "Wikipedia — Malaysian Indian Congress",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysian_Indian_Congress",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/mic.png"
+  },
+  {
+    "id": "pkr",
+    "name": "Parti Keadilan Rakyat (People's Justice Party)",
+    "abbreviation": "PKR",
+    "founded_year": 1999,
+    "coalition": "Pakatan Harapan (formed as a coalition in 2015; PKR is a founding member)",
+    "current_status_note": "Leading party in the Pakatan Harapan bloc; Pakatan Harapan leads the federal unity government since the 2022 election (needs re-verification).",
+    "leader": {
+      "name": "Anwar Ibrahim",
+      "position": "President",
+      "last_verified": "2025-06"
+    },
+    "website": "https://www.keadilanrakyat.org.my/",
+    "short_desc": {
+      "ms": "Parti berbilang kaum ditubuhkan pada 1999. Parti teras Pakatan Harapan.",
+      "en": "A multi-ethnic party founded in 1999. Core party of Pakatan Harapan."
+    },
+    "description": {
+      "ms": "PKR ditubuhkan pada April 1999 dalam gerakan Reformasi. Ia menjadi parti teras Pakatan Rakyat (2008) dan kemudian Pakatan Harapan, yang membentuk kerajaan persekutuan selepas PRU-14 (2018). Selepas PRU-15 (2022), PH mengetuai kerajaan perpaduan dengan Anwar Ibrahim sebagai Perdana Menteri.",
+      "en": "PKR was founded in April 1999 out of the Reformasi movement. It became a core party of Pakatan Rakyat (2008) and later Pakatan Harapan, which formed the federal government after GE14 (2018). After GE15 (2022), PH leads the federal unity government with Anwar Ibrahim as Prime Minister."
+    },
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "Parti Keadilan Rakyat official website",
+        "source_url": "https://www.keadilanrakyat.org.my/",
+        "published_date": null,
+        "last_verified": "2025-06"
+      },
+      {
+        "source_name": "Wikipedia — People's Justice Party (Malaysia)",
+        "source_url": "https://en.wikipedia.org/wiki/People%27s_Justice_Party_(Malaysia)",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/pkr.png"
+  },
+  {
+    "id": "dap",
+    "name": "Parti Tindakan Demokratik (Democratic Action Party)",
+    "abbreviation": "DAP",
+    "founded_year": 1966,
+    "coalition": "Pakatan Harapan (founding member, 2015; formerly member of Pakatan Rakyat 2008–2015)",
+    "current_status_note": "Component party of Pakatan Harapan; part of the federal unity government coalition since 2022 (needs re-verification).",
+    "leader": {
+      "name": "Gobind Singh Deo",
+      "position": "National Chairman",
+      "last_verified": "2025-06"
+    },
+    "website": "https://dapmalaysia.org/",
+    "short_desc": {
+      "ms": "Parti berbilang kaum berfahaman demokrasi sosial, ditubuhkan pada 1966. Komponen Pakatan Harapan.",
+      "en": "A multi-ethnic social democratic party founded in 1966. Component of Pakatan Harapan."
+    },
+    "description": {
+      "ms": "DAP ditubuhkan pada Mac 1966, berasal daripada akar umbi Sosialis Demokratik. Ia pernah menjadi komponen Pakatan Rakyat dan sejak 2015 komponen asas Pakatan Harapan.",
+      "en": "DAP was founded in March 1966, rooted in social democratic traditions. It was part of Pakatan Rakyat and, since 2015, a founding component of Pakatan Harapan."
+    },
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "DAP Malaysia official website",
+        "source_url": "https://dapmalaysia.org/",
+        "published_date": null,
+        "last_verified": "2025-06"
+      },
+      {
+        "source_name": "Wikipedia — Democratic Action Party",
+        "source_url": "https://en.wikipedia.org/wiki/Democratic_Action_Party",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/dap.png"
+  },
+  {
+    "id": "pas",
+    "name": "Parti Islam Se-Malaysia (Malaysian Islamic Party)",
+    "abbreviation": "PAS",
+    "founded_year": 1951,
+    "coalition": "Perikatan Nasional (founding member, 2020; formerly PAS was part of Barisan Nasional 1974–1982, Pakatan Rakyat 2008–2015, Gagasan Sejahtera)",
+    "current_status_note": "Core party of Perikatan Nasional; PN is the largest federal opposition bloc after GE15 (needs re-verification).",
+    "leader": {
+      "name": null,
+      "position": "President",
+      "last_verified": null
+    },
+    "website": "https://www.pas.org.my/",
+    "short_desc": {
+      "ms": "Parti berasaskan Islam, ditubuhkan pada 1951. Parti teras Perikatan Nasional.",
+      "en": "An Islamist party founded in 1951. Core party of Perikatan Nasional."
+    },
+    "description": {
+      "ms": "PAS ditubuhkan pada Ogos 1951 dan memerintah Kelantan sejak 1990 serta Terengganu dan Kedah dalam tempoh tertentu. Ia menjadi komponen Barisan Nasional (1974–1982), Pakatan Rakyat (2008–2015) dan sejak 2020 teras Perikatan Nasional.",
+      "en": "PAS was founded in August 1951 and has governed Kelantan since 1990, besides periods governing Terengganu and Kedah. It was part of Barisan Nasional (1974–1982), Pakatan Rakyat (2008–2015) and, since 2020, a core party of Perikatan Nasional."
+    },
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "PAS official website",
+        "source_url": "https://www.pas.org.my/",
+        "published_date": null,
+        "last_verified": "2025-06"
+      },
+      {
+        "source_name": "Wikipedia — Malaysian Islamic Party",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysian_Islamic_Party",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/pas.png"
+  },
+  {
+    "id": "bersatu",
+    "name": "Parti Pribumi Bersatu Malaysia (Malaysian United Indigenous Party)",
+    "abbreviation": "BERSATU / PPBM",
+    "founded_year": 2016,
+    "coalition": "Perikatan Nasional (founding member, 2020; formerly part of Pakatan Harapan 2018–2020)",
+    "current_status_note": "Core party of Perikatan Nasional (needs re-verification).",
+    "leader": {
+      "name": "Muhyiddin Yassin",
+      "position": "President",
+      "last_verified": "2025-06"
+    },
+    "website": "https://bersatu.org.my/",
+    "short_desc": {
+      "ms": "Parti berasaskan Bumiputera ditubuhkan pada 2016. Parti teras Perikatan Nasional; pernah mengetuai kerajaan PH 2018–2020.",
+      "en": "A Bumiputera-based party founded in 2016. Core party of Perikatan Nasional; previously led the PH government 2018–2020."
+    },
+    "description": {
+      "ms": "BERSATU ditubuhkan pada September 2016 oleh Muhyiddin Yassin dan penyokong bekas Perdana Menteri Mahathir Mohamad. Ia menjadi parti pemerintah teras selepas PRU-14 sehingga kejatuhan kerajaan PH pada Februari 2020, kemudian parti teras Perikatan Nasional.",
+      "en": "BERSATU was founded in September 2016 by Muhyiddin Yassin and supporters of former Prime Minister Mahathir Mohamad. It was a core governing party after GE14 until the PH government's collapse in February 2020, then became a core party of Perikatan Nasional."
+    },
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "BERSATU official website",
+        "source_url": "https://bersatu.org.my/",
+        "published_date": null,
+        "last_verified": "2025-06"
+      },
+      {
+        "source_name": "Wikipedia — Malaysian United Indigenous Party",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysian_United_Indigenous_Party",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/bersatu.png"
+  },
+  {
+    "id": "amanah",
+    "name": "Parti Amanah Negara (National Trust Party)",
+    "abbreviation": "AMANAH",
+    "founded_year": 2015,
+    "coalition": "Pakatan Harapan (founding member, 2015)",
+    "current_status_note": "Component party of Pakatan Harapan; part of the federal unity government coalition since 2022 (needs re-verification).",
+    "leader": {
+      "name": "Mohamad Sabu",
+      "position": "Chairman",
+      "last_verified": "2025-06"
+    },
+    "website": "https://amanah.my/",
+    "short_desc": {
+      "ms": "Parti berfahaman Islam progresif ditubuhkan pada 2015. Komponen Pakatan Harapan.",
+      "en": "A progressive Islamist party founded in 2015. Component of Pakatan Harapan."
+    },
+    "description": {
+      "ms": "AMANAH ditubuhkan pada September 2015 oleh bekas pemimpin dan aktivis PAS yang membentuk Parti Gerakan Harapan Baru. Ia komponen asas Pakatan Harapan.",
+      "en": "AMANAH was founded in September 2015 by former PAS leaders and activists from the Gerakan Harapan Baru movement. It is a founding component of Pakatan Harapan."
+    },
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "Wikipedia — National Trust Party (Malaysia)",
+        "source_url": "https://en.wikipedia.org/wiki/National_Trust_Party_(Malaysia)",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/amanah.png"
+  },
+  {
+    "id": "warisan",
+    "name": "Parti Warisan Sabah (Sabah Heritage Party)",
+    "abbreviation": "WARISAN",
+    "founded_year": 2016,
+    "coalition": null,
+    "current_status_note": "Independent Sabah-based party; not currently part of a registered federal coalition (needs re-verification).",
+    "leader": {
+      "name": "Shafie Apdal",
+      "position": "President",
+      "last_verified": "2025-06"
+    },
+    "website": "https://partiwarisan.my/",
+    "short_desc": {
+      "ms": "Parti berasaskan Sabah ditubuhkan pada 2016. Beroperasi secara bebas di peringkat persekutuan.",
+      "en": "A Sabah-based party founded in 2016. Operates independently at the federal level."
+    },
+    "description": {
+      "ms": "Warisan ditubuhkan pada Oktober 2016 oleh Shafie Apdal. Ia memerintah Sabah (2018–2020) dan menjadi parti oposisi Negeri selepas PRN Sabah 2020 sebelum pilihan raya negeri berikutnya.",
+      "en": "Warisan was founded in October 2016 by Shafie Apdal. It governed Sabah (2018–2020) and later served in state opposition after the 2020 Sabah state election."
+    },
+    "verification_status": "needs_review",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "Wikipedia — Sabah Heritage Party",
+        "source_url": "https://en.wikipedia.org/wiki/Sabah_Heritage_Party",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/warisan.jpg"
+  },
+  {
+    "id": "gps",
+    "name": "Gabungan Parti Sarawak (Sarawak Parties Alliance)",
+    "abbreviation": "GPS",
+    "founded_year": 2018,
+    "coalition": "GPS is itself a Sarawak-based coalition; it is not part of Barisan Nasional or Pakatan Harapan (historically associated with BN until 2018)",
+    "current_status_note": "GPS is a major partner in the federal unity government since 2022 (needs re-verification).",
+    "leader": {
+      "name": "Abang Johari Openg",
+      "position": "Chairman",
+      "last_verified": "2025-06"
+    },
+    "website": "https://gps.org.my/",
+    "short_desc": {
+      "ms": "Gabungan parti-parti berasaskan Sarawak, ditubuhkan pada 2018 selepas BN kehilangan kerajaan persekutuan.",
+      "en": "An alliance of Sarawak-based parties, formed in 2018 after BN lost the federal government."
+    },
+    "description": {
+      "ms": "GPS ditubuhkan pada Jun 2018 oleh parti-parti komponen BN Sarawak (termasuk PBB, SUPP, PRS, PDP) selepas PRU-14. Ia memenangi pilihan raya negeri Sarawak 2021 dengan majoriti besar dan menjadi rakan penting kerajaan perpaduan persekutuan selepas PRU-15.",
+      "en": "GPS was formed in June 2018 by Sarawak's BN component parties (including PBB, SUPP, PRS, PDP) after GE14. It won the 2021 Sarawak state election with a large majority and became an important partner of the federal unity government after GE15."
+    },
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "Wikipedia — Gabungan Parti Sarawak",
+        "source_url": "https://en.wikipedia.org/wiki/Gabungan_Parti_Sarawak",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/gps.png"
+  },
+  {
+    "id": "bn",
+    "name": "Barisan Nasional (National Front)",
+    "abbreviation": "BN",
+    "founded_year": 1973,
+    "coalition": "Registered coalition — the entry is included here for directory completeness; BN expanded from the earlier Alliance Party (1955)",
+    "current_status_note": "Registered coalition; component parties include UMNO, MCA, MIC and others. Part of the federal unity government since 2022 (needs re-verification).",
+    "leader": {
+      "name": "Ahmad Zahid Hamidi",
+      "position": "Chairman",
+      "last_verified": "2025-06"
+    },
+    "website": "https://www.barisannasional.my/",
+    "short_desc": {
+      "ms": "Gabungan politik berdaftar, ditubuhkan pada 1973 daripada gabungan Perikatan. Mempemerintah persekutuan 1974–2018.",
+      "en": "A registered political coalition formed in 1973 from the earlier Alliance. Governed the federation from 1974 to 2018."
+    },
+    "description": {
+      "ms": "Barisan Nasional ditubuhkan pada 1973, memperluas Perikatan (UMNO, MCA, MIC) kepada gabungan parti yang lebih luas. BN memerintah kerajaan persekutuan dari 1974 hingga 2018, kembali sebagai komponen kerajaan perpaduan selepas PRU-15 (2022).",
+      "en": "Barisan Nasional was formed in 1973, expanding the Alliance (UMNO, MCA, MIC) into a broader coalition. BN governed the federal government from 1974 to 2018, and since GE15 (2022) sits within the federal unity government."
+    },
+    "is_coalition": true,
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "Wikipedia — Barisan Nasional",
+        "source_url": "https://en.wikipedia.org/wiki/Barisan_Nasional",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/bn.png"
+  },
+  {
+    "id": "ph",
+    "name": "Pakatan Harapan (Alliance of Hope)",
+    "abbreviation": "PH",
+    "founded_year": 2015,
+    "coalition": "Registered coalition; founding members PKR, DAP, AMANAH (BERSATU was a member 2018–2020)",
+    "current_status_note": "Registered coalition; leads the federal unity government since 2022 (needs re-verification).",
+    "leader": {
+      "name": "Anwar Ibrahim",
+      "position": "Chairman",
+      "last_verified": "2025-06"
+    },
+    "website": "https://pakatanharapan.my/",
+    "short_desc": {
+      "ms": "Gabungan politik berdaftar, ditubuhkan 2015. Memerintah persekutuan 2018–2020 dan sejak 2022 dalam kerajaan perpaduan.",
+      "en": "A registered political coalition formed in 2015. Governed the federation 2018–2020 and since 2022 within the unity government."
+    },
+    "description": {
+      "ms": "Pakatan Harapan ditubuhkan pada 2015 oleh PKR, DAP dan AMANAH (kemudian disertai BERSATU). PH memenangi PRU-14 (2018), menamatkan 61 tahun pemerintahan BN, tetapi kerajaan itu runtuh pada Februari 2020. Selepas PRU-15 (2022), PH mengetuai kerajaan perpaduan di bawah Anwar Ibrahim.",
+      "en": "Pakatan Harapan was formed in 2015 by PKR, DAP and AMANAH (later joined by BERSATU). PH won GE14 (2018), ending 61 years of BN rule, but that government collapsed in February 2020. After GE15 (2022), PH leads the federal unity government under Anwar Ibrahim."
+    },
+    "is_coalition": true,
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "Wikipedia — Pakatan Harapan",
+        "source_url": "https://en.wikipedia.org/wiki/Pakatan_Harapan",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/ph.png"
+  },
+  {
+    "id": "pn",
+    "name": "Perikatan Nasional (National Alliance)",
+    "abbreviation": "PN",
+    "founded_year": 2020,
+    "coalition": "Registered coalition; founding members BERSATU, PAS, GERAKAN",
+    "current_status_note": "Registered coalition; largest federal opposition bloc after GE15 (needs re-verification).",
+    "leader": {
+      "name": "Muhyiddin Yassin",
+      "position": "Chairman",
+      "last_verified": "2025-06"
+    },
+    "website": "https://perikatannasional.my/",
+    "short_desc": {
+      "ms": "Gabungan politik berdaftar, ditubuhkan 2020. Gabungan oposisi persekutuan terbesar selepas PRU-15.",
+      "en": "A registered political coalition formed in 2020. The largest federal opposition bloc after GE15."
+    },
+    "description": {
+      "ms": "Perikatan Nasional ditubuhkan pada Februari–Mac 2020 selepas kejatuhan kerajaan PH, yang membawa Muhyiddin Yassin menjadi Perdana Menteri (2020–2021). Selepas PRU-15, PN menjadi blok oposisi terbesar di Parlimen.",
+      "en": "Perikatan Nasional was formed in February–March 2020 after the PH government's collapse, which brought Muhyiddin Yassin to the premiership (2020–2021). After GE15, PN became the largest opposition bloc in Parliament."
+    },
+    "is_coalition": true,
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "Wikipedia — Perikatan Nasional",
+        "source_url": "https://en.wikipedia.org/wiki/Perikatan_Nasional",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/pn.png"
+  },
+  {
+    "id": "gerakan",
+    "name": "Parti Gerakan Rakyat Malaysia (Malaysian People's Movement Party)",
+    "abbreviation": "GERAKAN",
+    "founded_year": 1968,
+    "coalition": "Perikatan Nasional (member since 2018; formerly Barisan Nasional 1974–2018)",
+    "current_status_note": "Component party of Perikatan Nasional (needs re-verification).",
+    "leader": {
+      "name": "Dominic Lau",
+      "position": "President",
+      "last_verified": "2025-06"
+    },
+    "website": "https://www.gerakan.org.my/",
+    "short_desc": {
+      "ms": "Parti berbilang kaum ditubuhkan pada 1968. Pernah komponen BN kini komponen PN.",
+      "en": "A multi-ethnic party founded in 1968. Formerly a BN component, now a PN component."
+    },
+    "description": {
+      "ms": "GERAKAN ditubuhkan pada 1968 sebagai parti berbilang kaum, menyertai Barisan Nasional pada 1974 dan keluar pada 2018 untuk menyertai Perikatan Nasional.",
+      "en": "GERAKAN was founded in 1968 as a multi-ethnic party, joined Barisan Nasional in 1974 and left in 2018 to join Perikatan Nasional."
+    },
+    "verification_status": "needs_review",
+    "last_verified": "2025-06",
+    "sources": [
+      {
+        "source_name": "Wikipedia — Parti Gerakan Rakyat Malaysia",
+        "source_url": "https://en.wikipedia.org/wiki/Parti_Gerakan_Rakyat_Malaysia",
+        "published_date": null,
+        "last_verified": "2025-06"
+      }
+    ],
+    "logo_file": "assets/images/parties/gerakan.png"
+  }
+]

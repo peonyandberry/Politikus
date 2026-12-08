@@ -1,0 +1,208 @@
+[
+  {
+    "id": "ydp-agong",
+    "title": {
+      "ms": "Yang di-Pertuan Agong",
+      "en": "Yang di-Pertuan Agong (King of Malaysia)"
+    },
+    "short_desc": {
+      "ms": "Ketua negara Malaysia dipilih secara berputar dari kalangan 9 Raja Melayu selama lima tahun.",
+      "en": "Malaysia's head of state, elected on a rotating five-year basis from among the nine Malay Rulers."
+    },
+    "description": {
+      "ms": "Malaysia ialah Raja Berperlembagaan. Yang di-Pertuan Agong ialah Ketua Negara, dipilih oleh Conference of Rulers (Majlis Raja-Raja) secara berputar antara sembilan Raja Melayu bagi tempoh lima tahun. Peranan termasuk melantik Perdana Menteri (biasanya pemimpin parti/gabungan yang mempunyai majoriti di Dewan Rakyat), memberi Perkenan Diraja kepada undang-undang, dan menjadi panglima tertinggi Angkatan Tentera Malaysia.",
+      "en": "Malaysia is a constitutional monarchy. The Yang di-Pertuan Agong is the head of state, elected by the Conference of Rulers on a rotating basis from among the nine Malay Rulers for a five-year term. Roles include appointing the Prime Minister (normally the leader of the party/coalition commanding a majority in the Dewan Rakyat), granting Royal Assent to legislation, and serving as Supreme Commander of the Malaysian Armed Forces."
+    },
+    "category": "Federal",
+    "facts": [
+      { "label": { "ms": "Sistem", "en": "System" }, "value": { "ms": "Raja Berperlembagaan", "en": "Constitutional monarchy" } },
+      { "label": { "ms": "Tempoh jawatan", "en": "Term" }, "value": { "ms": "5 tahun (berputar)", "en": "5 years (rotating)" } },
+      { "label": { "ms": "Dilantik oleh", "en": "Appointed by" }, "value": { "ms": "Majlis Raja-Raja", "en": "Conference of Rulers" } }
+    ],
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "Perlembagaan Persekutuan (Perkara 32–38)", "source_url": "https://www.parlimen.gov.my/", "published_date": null, "last_verified": "2025-06" },
+      { "source_name": "Wikipedia — Yang di-Pertuan Agong", "source_url": "https://en.wikipedia.org/wiki/Yang_di-Pertuan_Agong", "published_date": null, "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "prime-minister",
+    "title": {
+      "ms": "Perdana Menteri",
+      "en": "Prime Minister"
+    },
+    "short_desc": {
+      "ms": "Ketua kerajaan Malaysia, dilantik daripada ahli Dewan Rakyat yang mendapat kepercayaan majoriti.",
+      "en": "Malaysia's head of government, appointed from the Dewan Rakyat member who commands majority confidence."
+    },
+    "description": {
+      "ms": "Perdana Menteri ialah ketua kerajaan, yang mengawal kementerian dan polisi kerajaan persekutuan. Yang di-Pertuan Agong melantik Perdana Menteri daripada ahli Dewan Rakyat yang menurut pertimbangan Yang di-Pertuan Agong mendapat kepercayaan majoriti ahli dewan itu (Perkara 40(2)(a) Perlembagaan). Perdana Menteri kini ialah Dato' Seri Anwar Ibrahim (sejak November 2022).",
+      "en": "The Prime Minister is head of government, directing federal ministries and policy. The Yang di-Pertuan Agong appoints as Prime Minister a member of the Dewan Rakyat who, in the King's judgement, is likely to command the confidence of the majority of that house (Article 40(2)(a) of the Constitution). The current Prime Minister is Dato' Seri Anwar Ibrahim (since November 2022)."
+    },
+    "category": "Federal",
+    "facts": [
+      { "label": { "ms": "Semasa", "en": "Current" }, "value": { "ms": "Dato' Seri Anwar Ibrahim (sejak Nov 2022)", "en": "Dato' Seri Anwar Ibrahim (since Nov 2022)" } },
+      { "label": { "ms": "Dilantik oleh", "en": "Appointed by" }, "value": { "ms": "Yang di-Pertuan Agong", "en": "The Yang di-Pertuan Agong" } },
+      { "label": { "ms": "Asas perlembagaan", "en": "Constitutional basis" }, "value": { "ms": "Perkara 40(2)(a), 43", "en": "Articles 40(2)(a), 43" } }
+    ],
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "Portal Rasmi Perdana Menteri Malaysia", "source_url": "https://www.pmo.gov.my/", "published_date": null, "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "federal-cabinet",
+    "title": {
+      "ms": "Kabinet Persekutuan",
+      "en": "Federal Cabinet"
+    },
+    "short_desc": {
+      "ms": "Jawatankuasa menteri yang mengetuai kerajaan persekutuan dan menjawab kepada Parlimen.",
+      "en": "The council of ministers leading the federal government, accountable to Parliament."
+    },
+    "description": {
+      "ms": "Kabinet terdiri daripada Perdana Menteri dan menteri-menteri lain yang dilantik oleh Yang di-Pertuan Agong atas cadangan Perdana Menteri, daripada kalangan ahli Parlimen. Kabinet bertanggungjawab secara kolektif kepada Parlimen — konvensyen tanggungjawab kolektif diterima dari sistem Westminster.",
+      "en": "The Cabinet consists of the Prime Minister and other ministers appointed by the Yang di-Pertuan Agong on the Prime Minister's advice, from among members of Parliament. The Cabinet is collectively responsible to Parliament — a Westminster convention accepted under the Constitution."
+    },
+    "category": "Federal",
+    "facts": [
+      { "label": { "ms": "Pengerusi", "en": "Chair" }, "value": { "ms": "Perdana Menteri", "en": "Prime Minister" } },
+      { "label": { "ms": "Akauntabiliti", "en": "Accountability" }, "value": { "ms": "Tanggungjawab kolektif kepada Parlimen", "en": "Collectively responsible to Parliament" } }
+    ],
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "Portal Rasmi Perdana Menteri Malaysia", "source_url": "https://www.pmo.gov.my/", "published_date": null, "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "dewan-rakyat",
+    "title": {
+      "ms": "Dewan Rakyat",
+      "en": "Dewan Rakyat (House of Representatives)"
+    },
+    "short_desc": {
+      "ms": "Dewan rendah Parlimen dengan 222 ahli parlimen dipilih setiap lima tahun.",
+      "en": "The lower house of Parliament with 222 elected members of Parliament serving five-year terms."
+    },
+    "description": {
+      "ms": "Dewan Rakyat ialah dewan rendah Parlimen, terdiri daripada 222 Ahli Parlimen yang dipilih dalam pilihan raya umum setiap lima tahun melalui sistem undi selepas purata (first-past-the-post) dalam 222 kawasan persekutuan. Kuasa utama: menggubal undang-undang, meluluskan bajet (anggaran hasil dan perbelanjaan) dan menyemak kerajaan melalui soal jawab dan jawatankuasa.",
+      "en": "The Dewan Rakyat is the lower house of Parliament, consisting of 222 Members of Parliament elected in general elections every five years under a first-past-the-post system across 222 federal constituencies. Core powers: legislating, approving the budget, and scrutinising the government through questions and committees."
+    },
+    "category": "Parliament",
+    "facts": [
+      { "label": { "ms": "Bilangan kerusi", "en": "Seats" }, "value": "222" },
+      { "label": { "ms": "Tempoh", "en": "Term" }, "value": { "ms": "Maksimum 5 tahun", "en": "Maximum 5 years" } },
+      { "label": { "ms": "Yang Dipertua", "en": "Speaker" }, "value": { "ms": "Dipilih oleh Dewan", "en": "Elected by the House" } }
+    ],
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "Parlimen Malaysia", "source_url": "https://www.parlimen.gov.my/", "published_date": null, "last_verified": "2025-06" },
+      { "source_name": "SPR — Kawasan Persekutuan", "source_url": "https://spr.gov.my/", "published_date": null, "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "dewan-negara",
+    "title": {
+      "ms": "Dewan Negara",
+      "en": "Dewan Negara (Senate)"
+    },
+    "short_desc": {
+      "ms": "Dewan atas Parlimen dengan 70 senator — 26 dilantik oleh negeri, 44 oleh Agong.",
+      "en": "Parliament's upper house with 70 senators — 26 appointed by states, 44 by the Agong."
+    },
+    "description": {
+      "ms": "Dewan Negara ialah dewan atas Parlimen dengan 70 ahli: 26 dipilih oleh badan perundangan negeri (2 bagi setiap negeri) dan 44 dilantik oleh Yang di-Pertuan Agong atas cadangan Perdana Menteri, termasuk wakil kepentingan profesional dan kumpulan minoriti. Senator berkhidmat selama tiga tahun dan boleh dilantik semula sekali. Dewan Negara menyemak dan boleh menangguhkan rang undang-undang, tetapi tidak boleh menghalang bajet atau pindaan perlembagaan kekal.",
+      "en": "The Dewan Negara is the upper house with 70 members: 26 elected by state legislative assemblies (2 per state) and 44 appointed by the Yang di-Pertuan Agong on the Prime Minister's advice, including representatives of professional and minority groups. Senators serve three-year terms, renewable once. The Senate reviews and can delay legislation, but cannot permanently block money bills or constitutional amendments."
+    },
+    "category": "Parliament",
+    "facts": [
+      { "label": { "ms": "Bilangan senator", "en": "Senators" }, "value": "70" },
+      { "label": { "ms": "Tempoh", "en": "Term" }, "value": { "ms": "3 tahun (boleh sekali lanjut)", "en": "3 years (renewable once)" } },
+      { "label": { "ms": "Komposisi", "en": "Composition" }, "value": { "ms": "26 oleh negeri + 44 oleh Agong", "en": "26 by states + 44 by the Agong" } }
+    ],
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "Parlimen Malaysia", "source_url": "https://www.parlimen.gov.my/", "published_date": null, "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "state-government",
+    "title": {
+      "ms": "Kerajaan Negeri",
+      "en": "State Government"
+    },
+    "short_desc": {
+      "ms": "Setiap negeri mempunyai badan perundangan sendiri (DUN) dan EXCO/Majlis Mesyuarat Kerajaan Negeri.",
+      "en": "Each state has its own legislative assembly (DUN) and EXCO/State Executive Council."
+    },
+    "description": {
+      "ms": "Setiap negeri mempunyai badan perundangan negeri (Dewan Undangan Negeri) dengan ahli dipilih dalam pilihan raya negeri. Kerajaan negeri diketuai Menteri Besar/Ketua Menteri (atau Gabenor di Sabah, Sarawak, Perlis dalam konteks berbeza) dan EXCO. Perlembagaan membezakan Senarai Persekutuan, Senarai Negeri dan Senarai Bersama bagi menentukan bidang kuasa (contoh: negeri — tanah, hutan, agama Islam; persekutuan — pertahanan, pendidikan, kesihatan, perdagangan).",
+      "en": "Each state has a legislative assembly (Dewan Undangan Negeri) with members elected in state elections. State governments are led by a Menteri Besar/Chief Minister and an EXCO. The Constitution separates the Federal, State and Concurrent Lists to define jurisdiction (e.g. states — land, forests, Islamic religion; federation — defence, education, health, trade)."
+    },
+    "category": "State",
+    "facts": [
+      { "label": { "ms": "Badan negeri", "en": "State house" }, "value": { "ms": "Dewan Undangan Negeri (DUN)", "en": "State Legislative Assembly (DUN)" } },
+      { "label": { "ms": "Ketua kerajaan negeri", "en": "State head of government" }, "value": { "ms": "Menteri Besar / Ketua Menteri", "en": "Menteri Besar / Chief Minister" } }
+    ],
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "Perlembagaan Persekutuan — Senarai Kesembilan", "source_url": "https://www.parlimen.gov.my/", "published_date": null, "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "spr",
+    "title": {
+      "ms": "Suruhanjaya Pilihan Raya (SPR)",
+      "en": "Election Commission (SPR)"
+    },
+    "short_desc": {
+      "ms": "Badan perlembagaan yang menguruskan pilihan raya umum dan negeri di Malaysia.",
+      "en": "The constitutional body that conducts general and state elections in Malaysia."
+    },
+    "description": {
+      "ms": "Suruhanjaya Pilihan Raya ditubuhkan di bawah Perkara 114 Perlembagaan Persekutuan sebagai badan bebas untuk mengurus pilihan raya: menyediakan daftar pemilih, mengemas kini sempadan kawasan pilihan raya (dengan semakan berkala), menjalankan pilihan raya umum, negeri dan kecil, serta mendidik orang ramai tentang proses pilihan raya.",
+      "en": "The Election Commission, established under Article 114 of the Federal Constitution, is an independent body managing elections: preparing the electoral roll, reviewing constituency boundaries (with periodic redelineation), conducting general, state and by-elections, and educating the public about the electoral process."
+    },
+    "category": "Federal",
+    "facts": [
+      { "label": { "ms": "Asas perlembagaan", "en": "Constitutional basis" }, "value": { "ms": "Perkara 114", "en": "Article 114" } },
+      { "label": { "ms": "Laman rasmi", "en": "Official site" }, "value": "spr.gov.my" }
+    ],
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "Suruhanjaya Pilihan Raya Malaysia", "source_url": "https://spr.gov.my/", "published_date": null, "last_verified": "2025-06" }
+    ]
+  },
+  {
+    "id": "conference-of-rulers",
+    "title": {
+      "ms": "Majlis Raja-Raja",
+      "en": "Conference of Rulers"
+    },
+    "short_desc": {
+      "ms": "Majlis 9 Raja Melayu dan 4 Yang Dipertua Negeri; memilih Yang di-Pertuan Agong.",
+      "en": "Council of the 9 Malay Rulers and 4 state Governors; elects the Yang di-Pertuan Agong."
+    },
+    "description": {
+      "ms": "Majlis Raja-Raja terdiri daripada sembilan Raja Melayu dan empat Yang Dipertua Negeri. Fungsi utama termasuk memilih Yang di-Pertuan Agong dan Timbalan Agong secara berputar setiap lima tahun, memberi pertimbangan tentang undang-undang tertentu dan hal-hal dasar negara.",
+      "en": "The Conference of Rulers comprises the nine Malay Rulers and four state Governors (Yang Dipertua Negeri). Key functions include electing the Yang di-Pertuan Agong and Deputy Agong on a rotating five-year basis and deliberating on certain laws and national policy matters."
+    },
+    "category": "Federal",
+    "facts": [
+      { "label": { "ms": "Ahli", "en": "Members" }, "value": { "ms": "9 Raja Melayu + 4 Yang Dipertua Negeri", "en": "9 Malay Rulers + 4 Governors" } },
+      { "label": { "ms": "Fungsi utama", "en": "Key function" }, "value": { "ms": "Memilih Agong", "en": "Electing the Agong" } }
+    ],
+    "verification_status": "verified",
+    "last_verified": "2025-06",
+    "sources": [
+      { "source_name": "Perlembagaan Persekutuan (Perkara 38)", "source_url": "https://www.parlimen.gov.my/", "published_date": null, "last_verified": "2025-06" }
+    ]
+  }
+]

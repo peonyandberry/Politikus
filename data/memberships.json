@@ -1,0 +1,58 @@
+[
+  {
+    "politician_id": "anwar-ibrahim",
+    "history": [
+      { "party_id": "umno", "party_name": "UMNO", "role": "Ahli (Member)", "period": "1970s–1998" },
+      { "party_id": "pkr", "party_name": "Parti Keadilan Nasional / Parti Keadilan Rakyat", "role": "Pengasas dan Presiden (Founder and President)", "period": "1999–present" }
+    ],
+    "previous_positions": [
+      { "position": { "ms": "Menteri Belia dan Sukan", "en": "Minister of Youth and Sports" }, "period": "1983–1987" },
+      { "position": { "ms": "Menteri Pendidikan", "en": "Minister of Education" }, "period": "1986–1991" },
+      { "position": { "ms": "Menteri Kewangan", "en": "Minister of Finance" }, "period": "1991–1998" },
+      { "position": { "ms": "Timbalan Perdana Menteri", "en": "Deputy Prime Minister" }, "period": "1993–1998" },
+      { "position": { "ms": "Ketua Pembangkang", "en": "Leader of the Opposition" }, "period": "2008–2015; 2018–2020" }
+    ],
+    "verification_status": "verified",
+    "last_verified": "2025-06"
+  },
+  {
+    "politician_id": "muhyiddin-yassin",
+    "history": [
+      { "party_id": "umno", "party_name": "UMNO", "role": "Ahli; Timbalan Presiden (Member; Deputy President)", "period": "1970s–2016" },
+      { "party_id": "bersatu", "party_name": "BERSATU", "role": "Pengasas dan Presiden (Founder and President)", "period": "2016–present" }
+    ],
+    "previous_positions": [
+      { "position": { "ms": "Menteri Besar Johor", "en": "Menteri Besar of Johor" }, "period": "1986–1995" },
+      { "position": { "ms": "Timbalan Perdana Menteri", "en": "Deputy Prime Minister" }, "period": "2009–2015" },
+      { "position": { "ms": "Menteri Dalam Negeri", "en": "Home Minister" }, "period": "2018–2020" },
+      { "position": { "ms": "Perdana Menteri Malaysia ke-8", "en": "8th Prime Minister of Malaysia" }, "period": "2020–2021" }
+    ],
+    "verification_status": "verified",
+    "last_verified": "2025-06"
+  },
+  {
+    "politician_id": "ahmad-zahid-hamidi",
+    "history": [
+      { "party_id": "umno", "party_name": "UMNO", "role": "Ahli; Presiden (Member; President)", "period": "1990s–present" }
+    ],
+    "previous_positions": [
+      { "position": { "ms": "Menteri Dalam Negeri", "en": "Home Minister" }, "period": "2013–2018" },
+      { "position": { "ms": "Timbalan Perdana Menteri", "en": "Deputy Prime Minister" }, "period": "2015–2018" }
+    ],
+    "verification_status": "verified",
+    "last_verified": "2025-06"
+  },
+  {
+    "politician_id": "shafie-apdal",
+    "history": [
+      { "party_id": "umno", "party_name": "UMNO", "role": "Ahli; Naib Presiden (Member; Vice-President)", "period": "1990s–2016" },
+      { "party_id": "warisan", "party_name": "Parti Warisan Sabah", "role": "Pengasas dan Presiden (Founder and President)", "period": "2016–present" }
+    ],
+    "previous_positions": [
+      { "position": { "ms": "Menteri Pembangunan Luar Bandar dan Wilayah", "en": "Minister of Rural and Regional Development" }, "period": "2009–2015" },
+      { "position": { "ms": "Ketua Menteri Sabah", "en": "Chief Minister of Sabah" }, "period": "2018–2020" }
+    ],
+    "verification_status": "verified",
+    "last_verified": "2025-06"
+  }
+]

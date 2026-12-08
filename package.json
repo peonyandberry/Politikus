@@ -1,0 +1,17 @@
+{
+  "name": "politikus",
+  "version": "1.0.0",
+  "description": "POLITIKUS - Malaysian political education web app",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node tests/validate.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "jsdom": "^31.0.1"
+  }
+}

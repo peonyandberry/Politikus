@@ -1,0 +1,17 @@
+{
+  "note": "Central source registry. Individual records embed their own source metadata; this file indexes the primary sources used across the app.",
+  "sources": [
+    { "id": "spr", "source_name": "Suruhanjaya Pilihan Raya Malaysia (SPR)", "source_url": "https://spr.gov.my/", "used_for": ["elections", "institutions"] },
+    { "id": "spr-open-data", "source_name": "SPR Open Data", "source_url": "https://opendata.spr.gov.my/", "used_for": ["elections"] },
+    { "id": "parlimen", "source_name": "Parlimen Malaysia", "source_url": "https://www.parlimen.gov.my/", "used_for": ["institutions", "politicians"] },
+    { "id": "pmo", "source_name": "Portal Rasmi Perdana Menteri Malaysia", "source_url": "https://www.pmo.gov.my/", "used_for": ["politicians", "institutions"] },
+    { "id": "electiondata-my", "source_name": "ElectionData.MY", "source_url": "https://electiondata.my/", "used_for": ["elections"] },
+    { "id": "moe", "source_name": "Kementerian Pendidikan Malaysia", "source_url": "https://www.moe.gov.my/", "used_for": ["policies"] },
+    { "id": "mof", "source_name": "Kementerian Kewangan Malaysia", "source_url": "https://www.mof.gov.my/", "used_for": ["policies"] },
+    { "id": "mosti", "source_name": "Kementerian Sains, Teknologi dan Inovasi (MOSTI)", "source_url": "https://www.mosti.gov.my/", "used_for": ["policies"] },
+    { "id": "kpkt", "source_name": "Kementerian Perumahan dan Kerajaan Tempatan (KPKT)", "source_url": "https://www.kpkt.gov.my/", "used_for": ["policies"] },
+    { "id": "mrt-corp", "source_name": "MRT Corp", "source_url": "https://www.mrt.com.my/", "used_for": ["policies"] },
+    { "id": "seda", "source_name": "SEDA Malaysia", "source_url": "https://www.seda.gov.my/", "used_for": ["policies"] },
+    { "id": "wikipedia-ms-parties", "source_name": "Wikipedia BM — Senarai parti politik Malaysia", "source_url": "https://ms.wikipedia.org/wiki/Senarai_parti_politik_Malaysia", "used_for": ["parties"], "note": "Discovery only; facts cross-checked against official sources where available." }
+  ]
+}

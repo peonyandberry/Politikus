@@ -1,0 +1,70 @@
+/* ============================================================
+   POLITIKUS — Responsive rules (responsive.css)
+   ============================================================ */
+
+/* Tablet and below: hamburger nav takes over below 1240px */
+@media (max-width: 1240px) {
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--bh-black);
+    flex-direction: column;
+    padding: 0.8rem 1rem 1.2rem;
+    box-shadow: 6px 6px 0 rgba(229, 57, 53, 0.5);
+    margin-left: 0;
+    border-top: 2px solid var(--bh-yellow);
+  }
+  .main-nav.open { display: flex; }
+  .main-nav a { padding: 0.7rem 0.9rem; font-size: 1rem; border-top: none; border-left: 3px solid transparent; }
+  .main-nav a:hover { border-left-color: var(--bh-yellow); }
+  .main-nav a.active { border-left-color: var(--bh-red); }
+  .menu-toggle { display: inline-flex; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+
+  /* Homepage */
+  .home-hero { grid-template-columns: 1fr; padding: 2.4rem 1.8rem; gap: 1.6rem; }
+  .hero-visual { max-width: 300px; }
+  .module-grid { grid-template-columns: repeat(2, 1fr); }
+  .module-card.featured { grid-column: span 2; }
+  .stats-strip { grid-template-columns: 1fr 1fr; }
+  .stat-card { border-bottom: 2px solid var(--bh-black); }
+  .transparency-panel { grid-template-columns: 1fr; padding: 2rem 1.8rem; }
+  .institution-band-item { border-right: none; border-bottom: 1px solid var(--bh-grey-light); }
+  .institution-band-item:last-child { border-bottom: none; }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .header-inner { flex-wrap: wrap; }
+  .brand-text { font-size: 0.95rem; }
+  .page-hero { padding: 1.8rem 1.2rem; }
+  .page-hero::before { width: 90px; height: 90px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .detail-header { flex-direction: column; }
+  .fact-list li { flex-direction: column; gap: 0.1rem; }
+  .fact-list .fact-label { min-width: 0; }
+  .toolbar { flex-direction: column; align-items: stretch; }
+  .toolbar input[type="search"] { min-width: 0; }
+  .quiz-container { padding: 1.3rem; }
+  .gov-flow .flow-node { flex: 1 1 100%; border-right: none; border-bottom: 1px solid var(--bh-offwhite); }
+
+  /* Homepage */
+  .home-hero { padding: 2rem 1.3rem; }
+  .home-hero h1 { font-size: 1.8rem; }
+  .home-hero-sub { font-size: 0.95rem; }
+  .hero-visual { max-width: 240px; }
+  .hv-tri { border-left-width: 50px; border-bottom-width: 78px; }
+  .module-grid { grid-template-columns: 1fr; }
+  .module-card.featured { grid-column: span 1; }
+  .stats-strip { grid-template-columns: 1fr 1fr; }
+  .stat-card { padding: 1rem 1.1rem; }
+  .stat-card .stat-value { font-size: 1.8rem; }
+  .institution-band { grid-template-columns: 1fr; }
+  .start-learning { grid-template-columns: 1fr; }
+  .section-band-alt { padding: 1.8rem 1.3rem; }
+  .section-kicker { font-size: 0.7rem; }
+  .party-logo-strip .party-logo { width: 44px; height: 44px; }
+}
